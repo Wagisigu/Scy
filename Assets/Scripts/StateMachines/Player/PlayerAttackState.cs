@@ -38,7 +38,7 @@ public class PlayerAttackState : PlayerActionState
     #region Attack Callbacks
     public void AttackFinished()
     {
-        _stateMachine.ChangeState(_playerController.IdleState);
+        TransitionToPassiveState();
     }
     #endregion
 }

@@ -31,7 +31,7 @@ public class PlayerDodgeState : PlayerActionState
     public void DodgeFinished()
     {
         _playerController.UnlockMovementControl();
-        _stateMachine.ChangeState(_playerController.IdleState);
+        TransitionToPassiveState();
     }
 
     public override void OnExit()

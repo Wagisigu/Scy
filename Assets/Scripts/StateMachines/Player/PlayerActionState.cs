@@ -11,4 +11,16 @@ public class PlayerActionState : PlayerState
     {
     }
     #endregion
+
+    protected void TransitionToPassiveState()
+    {
+        if (_playerController.IsGrounded)
+        {
+            _stateMachine.ChangeState(_playerController.IdleState);
+        }
+        else
+        {
+            _stateMachine.ChangeState(_playerController.AirState);
+        }
+    }
 }

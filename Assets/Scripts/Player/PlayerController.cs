@@ -122,6 +122,7 @@ public class PlayerController : MonoBehaviour
             {
                 if (Physics2D.OverlapCircle(_groundCheckPoints[i].position, _groundCheckRadius, _groundLayer))
                 {
+                    CanDoubleJump = true; // Reset double jump when grounded
                     IsGrounded = true;
                     break;
                 }
@@ -130,6 +131,7 @@ public class PlayerController : MonoBehaviour
         IsWalled = Physics2D.OverlapCircle(_wallCheckPoint.position, _wallCheckRadius, _groundLayer);
         if (IsWalled)
         {
+            CanDoubleJump = true; // Reset double jump when walled
             WallDirection = _wallCheckPoint.position.x > transform.position.x ? 1 : -1;
         }
         else

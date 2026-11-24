@@ -13,7 +13,7 @@ public class PlayerDoubleJumpState : PlayerJumpState
     {
         if (!_ignoreAnimationEndCallback)
         {
-            _stateMachine.ChangeState(_playerController.AirState);
+            TransitionToPassiveState();
         }
     }
     #endregion
