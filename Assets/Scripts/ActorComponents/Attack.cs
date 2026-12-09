@@ -23,6 +23,7 @@ public class Attack : MonoBehaviour
     private void EnableAttackHitbox()
     {
         // Detect collisions with enemies here using a capsule collider
+        Physics.SyncTransforms();
         DrawDebugCapsule2D(
             _attackHitboxPoint.position,
             _attackHitboxPoint.localScale,

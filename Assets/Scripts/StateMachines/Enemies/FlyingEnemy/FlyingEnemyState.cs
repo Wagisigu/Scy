@@ -3,14 +3,14 @@ using UnityEngine;
 public abstract class FlyingEnemyState
 {
     #region Protected References
-    protected PlayerInputHandler _inputHandler;
-    protected PlayerStateMachine _stateMachine;
+    protected FlyingEnemyController _enemyController;
+    protected FlyingEnemyStateMachine _stateMachine;
     protected string _animationName;
     #endregion
 
-    public FlyingEnemyState(PlayerInputHandler inputHandler, PlayerStateMachine stateMachine, string animationName)
+    public FlyingEnemyState(FlyingEnemyController enemyController, FlyingEnemyStateMachine stateMachine, string animationName)
     {
-        _inputHandler = inputHandler;
+        _enemyController = enemyController;
         _stateMachine = stateMachine;
         _animationName = animationName;
     }
@@ -18,6 +18,10 @@ public abstract class FlyingEnemyState
     #region State Lifecycle
     public virtual void OnEnter()
     {
+        if (!string.IsNullOrEmpty(_animationName))
+        {
+            _enemyController.PlayAnimation(_animationName);
+        }
     }
 
     public virtual void OnExit()
@@ -34,4 +38,9 @@ public abstract class FlyingEnemyState
     {
     }
     #endregion
+
+    protected void TransitionToPassiveState()
+    {
+        _stateMachine.ChangeState(_enemyController.IdleState);
+    }
 }
