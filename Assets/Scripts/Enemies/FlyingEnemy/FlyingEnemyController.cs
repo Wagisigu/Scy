@@ -19,7 +19,7 @@ public class FlyingEnemyController : MonoBehaviour
     [Header("Engage Settings")]
     [SerializeField] private float _chaseSpeed = 2f;
     [SerializeField] private float _detectionRadius = 5f;
-    [SerializeField] private float _engageStopDistance = 0.5f;
+    [SerializeField] private float _attackRange = 0.5f;
     #endregion
 
     #region State Machine
@@ -27,6 +27,7 @@ public class FlyingEnemyController : MonoBehaviour
     public FlyingEnemyState IdleState { get; private set; }
     public FlyingEnemyState PatrolState { get; private set; }
     public FlyingEnemyState EngageState { get; private set; }
+    public FlyingEnemyState AttackState { get; private set; }
     #endregion
 
     #region State Data
@@ -36,7 +37,7 @@ public class FlyingEnemyController : MonoBehaviour
     public float PatrolRadius => _patrolRadius;
     public float ChaseSpeed => _chaseSpeed;
     public float DetectionRadius => _detectionRadius;
-    public float EngageStopDistance => _engageStopDistance;
+    public float AttackRange => _attackRange;
     public PlayerController PlayerTarget => PlayerController.Instance;
     #endregion
 
@@ -57,7 +58,8 @@ public class FlyingEnemyController : MonoBehaviour
         StateMachine = new FlyingEnemyStateMachine();
         IdleState = new FlyingEnemyIdleState(this, StateMachine, "Bat_Idle");
         PatrolState = new FlyingEnemyPatrolState(this, StateMachine, "Bat_Idle");
-        EngageState = new FlyingEnemyEngageState(this, StateMachine, "Bat_Attack");
+        EngageState = new FlyingEnemyEngageState(this, StateMachine, "Bat_Idle");
+        AttackState = new FlyingEnemyAttackState(this, StateMachine, "Bat_Attack");
     }
 
     private void Start()
@@ -143,13 +145,8 @@ public class FlyingEnemyController : MonoBehaviour
     #region Detection
     public bool IsPlayerInRange()
     {
-        return IsPlayerInRange(DetectionRadius);
-    }
-
-    public bool IsPlayerInRange(float radius)
-    {
         PlayerController player = PlayerTarget;
-        return player != null && Vector2.Distance(transform.position, player.transform.position) <= radius;
+        return player != null && Vector2.Distance(transform.position, player.transform.position) <= DetectionRadius;
     }
     #endregion
 

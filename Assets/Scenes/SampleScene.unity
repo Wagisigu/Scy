@@ -325,6 +325,48 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   ManualInvulnerability: 0
+--- !u!1 &184020932 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5920296071511518006, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+  m_PrefabInstance: {fileID: 8860095821792531112}
+  m_PrefabAsset: {fileID: 0}
+--- !u!70 &184020934
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184020932}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.65, y: 0}
+  m_Size: {x: 1.33, y: 0.4}
+  m_Direction: 1
 --- !u!1 &331062389
 GameObject:
   m_ObjectHideFlags: 0
@@ -868,6 +910,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 850353471}
+  - component: {fileID: 850353472}
   m_Layer: 7
   m_Name: Hitbox
   m_TagString: Untagged
@@ -890,6 +933,43 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1329411244}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!70 &850353472
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 850353470}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 0.32, y: 0.13}
+  m_Direction: 1
 --- !u!1 &912278030
 GameObject:
   m_ObjectHideFlags: 0
@@ -3603,10 +3683,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Attack
   _attackStrength: 1
-  _attackHitboxPoint: {fileID: 850353471}
   _enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  _collider: {fileID: 850353472}
 --- !u!1001 &1575494037
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3938,6 +4018,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 795503693356383180, guid: f05e3099ab74d5749bdc810d46ca169a, type: 3}
+      propertyPath: _attackRange
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 5460365318676153604, guid: f05e3099ab74d5749bdc810d46ca169a, type: 3}
       propertyPath: m_Material
       value: 
@@ -3969,6 +4053,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2432340028756298030, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: _collider
+      value: 
+      objectReference: {fileID: 184020934}
     - target: {fileID: 3355809946270819509, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -4017,10 +4105,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 7860229158594367352, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: _invulDuration
+      value: 0.5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5920296071511518006, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 184020934}
   m_SourcePrefab: {fileID: 100100000, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
