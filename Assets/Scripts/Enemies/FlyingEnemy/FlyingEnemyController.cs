@@ -9,6 +9,7 @@ public class FlyingEnemyController : MonoBehaviour
     private Rigidbody2D _rb;
     private Animator _animator;
     private Health _health;
+    private Navigator _navigator;
     #endregion
 
     #region Serialized Settings
