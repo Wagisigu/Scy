@@ -20,12 +20,11 @@ public class FlyingEnemyEngageState : FlyingEnemyState
         Vector2 toPlayer = player.transform.position - _enemyController.transform.position;
         if (toPlayer.magnitude > _enemyController.AttackRange)
         {
-            Vector2 velocity = toPlayer.normalized * _enemyController.ChaseSpeed;
-            _enemyController.SetVelocity(velocity);
+            _enemyController.NavigateToPlayer();
         }
         else
         {
-            _enemyController.SetVelocity(Vector2.zero);
+            _enemyController.StopNavigation();
             _stateMachine.ChangeState(_enemyController.AttackState);
             return;
         }

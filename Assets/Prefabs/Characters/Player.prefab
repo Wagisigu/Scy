@@ -71,6 +71,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1623588254930044008}
+  - component: {fileID: 1078283153412201226}
   m_Layer: 7
   m_Name: Hitbox
   m_TagString: Untagged
@@ -93,6 +94,43 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3355809946270819509}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!70 &1078283153412201226
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5920296071511518006}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.65, y: 0}
+  m_Size: {x: 1.33, y: 0.4}
+  m_Direction: 1
 --- !u!1 &6429356486356830806
 GameObject:
   m_ObjectHideFlags: 0
@@ -184,7 +222,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -571506119
-  m_SortingLayer: 2
+  m_SortingLayer: -1
   m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2237285443321258136, guid: 14f676238d72ada48acddf584bcbca35, type: 3}
@@ -312,7 +350,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   _maxHealth: 10
   _currentHealth: 0
-  _invulDuration: 1
+  _invulDuration: 0.5
   OnHealthChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -588,10 +626,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Attack
   _attackStrength: 1
-  _attackHitboxPoint: {fileID: 1623588254930044008}
   _enemyLayer:
     serializedVersion: 2
     m_Bits: 256
+  _collider: {fileID: 1078283153412201226}
 --- !u!1 &7156762466852037034
 GameObject:
   m_ObjectHideFlags: 0

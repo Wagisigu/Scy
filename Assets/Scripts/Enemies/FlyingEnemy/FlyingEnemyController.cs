@@ -54,6 +54,7 @@ public class FlyingEnemyController : MonoBehaviour
         _rb = GetComponent<Rigidbody2D>();
         _animator = GetComponent<Animator>();
         _health = GetComponent<Health>();
+        _navigator = GetComponent<Navigator>();
 
         PatrolOrigin = transform.position;
         StateMachine = new FlyingEnemyStateMachine();
@@ -121,6 +122,22 @@ public class FlyingEnemyController : MonoBehaviour
         {
             float direction = Mathf.Sign(horizontalVelocity);
             transform.localScale = new Vector3(direction * Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+        }
+    }
+
+    public void NavigateToPlayer()
+    {
+        if (_navigator != null && PlayerTarget != null)
+        {
+            _navigator.SetDestination(PlayerTarget.transform.position);
+        }
+    }
+
+    public void StopNavigation()
+    {
+        if (_navigator != null)
+        {
+            _navigator.StopFollowingPath();
         }
     }
 
