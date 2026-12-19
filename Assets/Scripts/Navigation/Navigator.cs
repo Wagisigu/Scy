@@ -19,8 +19,9 @@ public class Navigator : MonoBehaviour
         _rb = GetComponent<Rigidbody2D>();
     }
 
-    public bool SetDestination(Vector2 destination)
+    public bool SetDestination(Vector2 destination, float moveSpeed)
     {
+        _moveSpeed = moveSpeed;
         if (_gridManager == null)
         {
             Debug.LogError("A NavigationGridManager must be assigned to the Navigator.", this);
@@ -67,7 +68,6 @@ public class Navigator : MonoBehaviour
             }
             return;
         }
-
-        _rb.MovePosition(Vector2.MoveTowards(position, target, _moveSpeed * Time.fixedDeltaTime));
+        _rb.linearVelocity = (target - position).normalized * _moveSpeed;
     }
 }

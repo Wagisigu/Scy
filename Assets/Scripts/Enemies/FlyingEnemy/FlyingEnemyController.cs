@@ -10,6 +10,7 @@ public class FlyingEnemyController : MonoBehaviour
     private Animator _animator;
     private Health _health;
     private Navigator _navigator;
+    [SerializeField] private FlyingEnemyData _flyingEnemyData;
     #endregion
 
     #region Serialized Settings
@@ -48,6 +49,8 @@ public class FlyingEnemyController : MonoBehaviour
     public float CurrentVelocityX => _rb.linearVelocityX;
     #endregion
 
+    private float _lastNavigationTime;
+
     #region Unity Lifecycle
     private void Awake()
     {
@@ -71,6 +74,7 @@ public class FlyingEnemyController : MonoBehaviour
 
     private void Update()
     {
+        UpdateFacingDirection(CurrentVelocityX);
         StateMachine.Update();
     }
 
@@ -127,9 +131,10 @@ public class FlyingEnemyController : MonoBehaviour
 
     public void NavigateToPlayer()
     {
-        if (_navigator != null && PlayerTarget != null)
+        if (_navigator != null && PlayerTarget != null && Time.time - _lastNavigationTime > _flyingEnemyData.NavigationInterval)
         {
-            _navigator.SetDestination(PlayerTarget.transform.position);
+            _navigator.SetDestination(PlayerTarget.transform.position, _flyingEnemyData.MoveSpeed);
+            _lastNavigationTime = Time.time;
         }
     }
 
@@ -181,7 +186,7 @@ public class FlyingEnemyController : MonoBehaviour
     }
     #endregion
 
-    private void OnDrawGizmosSelected()
+    private void OnDrawGizmos()
     {
         Gizmos.color = Color.yellow;
         Vector3 origin = Application.isPlaying ? PatrolOrigin : transform.position;

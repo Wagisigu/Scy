@@ -9,14 +9,15 @@ public class NavigationGridManager : MonoBehaviour
     [SerializeField] private Vector2 _areaSize = new(10f, 10f);
     [SerializeField, Min(0.01f)] private float _nodeSpacing = 1f;
     [SerializeField, Min(0.01f)] private float _collisionCheckRadius = 0.5f;
+    [SerializeField, Min(0f)] private float _gizmoRadius = 0.1f;
     [SerializeField] private LayerMask _groundLayer;
-    [SerializeField, HideInInspector] private List<NavigationGridNode> _generatedNodes = new();
+    [SerializeField, HideInInspector] private bool[] _serializedAccessibility = System.Array.Empty<bool>();
 
-    [System.NonSerialized] public NavigationGridNode[,] Nodes;
+    [System.NonSerialized] public bool[,] IsAccessible;
 
     public List<Vector2> GetPath(Vector2 start, Vector2 end)
     {
-        if (Nodes == null || Nodes.Length == 0)
+        if (IsAccessible == null || IsAccessible.Length == 0)
         {
             Debug.LogWarning("Navigation grid is not generated or empty.", this);
             return null;
@@ -27,7 +28,7 @@ public class NavigationGridManager : MonoBehaviour
             Debug.LogWarning("Start or end position is outside the navigation grid.", this);
             return null;
         }
-        List<Vector2Int> pathNodes = FindPath(startIndex, endIndex, Nodes);
+        List<Vector2Int> pathNodes = AStarPathFinder.FindPath(IsAccessible, startIndex, endIndex);
         if (pathNodes == null)
         {
             Debug.LogWarning("No path found between the specified positions.", this);
@@ -36,7 +37,7 @@ public class NavigationGridManager : MonoBehaviour
         List<Vector2> pathPositions = new();
         foreach (Vector2Int index in pathNodes)
         {
-            pathPositions.Add(Nodes[index.x, index.y].transform.position);
+            pathPositions.Add(GetNodePosition(index));
         }
         return pathPositions;
     }
@@ -44,7 +45,7 @@ public class NavigationGridManager : MonoBehaviour
     private bool TryGetClosestIndex(Vector2 position, out Vector2Int index)
     {
         index = default;
-        if (Nodes == null || Nodes.Length == 0)
+        if (IsAccessible == null || IsAccessible.Length == 0)
         {
             return false;
         }
@@ -53,124 +54,14 @@ public class NavigationGridManager : MonoBehaviour
         int columnIndex = Mathf.RoundToInt(Vector2.Dot(offset, transform.right) / _nodeSpacing);
         int rowIndex = Mathf.RoundToInt(Vector2.Dot(offset, transform.up) / _nodeSpacing);
 
-        if (columnIndex < 0 || columnIndex >= Nodes.GetLength(0)
-            || rowIndex < 0 || rowIndex >= Nodes.GetLength(1))
+        if (columnIndex < 0 || columnIndex >= IsAccessible.GetLength(0)
+            || rowIndex < 0 || rowIndex >= IsAccessible.GetLength(1))
         {
             return false;
         }
 
         index = new Vector2Int(columnIndex, rowIndex);
         return true;
-    }
-
-    private List<Vector2Int> FindPath(Vector2Int startIndex, Vector2Int endIndex, NavigationGridNode[,] grid)
-    {
-        // Implement your pathfinding algorithm here (e.g., A* or Dijkstra's algorithm)
-        // This is a placeholder implementation that returns a direct path if both nodes are accessible
-        if (!grid[startIndex.x, startIndex.y].IsAccessible || !grid[endIndex.x, endIndex.y].IsAccessible)
-        {
-            return null;
-        }
-
-        // Create a grid of AStarNodes corresponding to the NavigationGridNodes
-        Vector2Int[,] parentGrid = new Vector2Int[grid.GetLength(0), grid.GetLength(1)];
-        int[,] gCostGrid = new int[grid.GetLength(0), grid.GetLength(1)];
-        int[,] hCostGrid = new int[grid.GetLength(0), grid.GetLength(1)];
-        for (int x = 0; x < grid.GetLength(0); x++)
-        {
-            for (int y = 0; y < grid.GetLength(1); y++)
-            {
-                hCostGrid[x, y] = GetHCost(new Vector2Int(x, y), endIndex);
-            }
-        }
-
-        List<Vector2Int> openSet = new();
-        List<Vector2Int> closedSet = new();
-
-        openSet.Add(startIndex);
-
-        while(openSet.Count > 0)
-        {
-            Vector2Int currentIndex = openSet[0];
-            int currentNodeIndex = 0;
-            int currentFCost = gCostGrid[currentIndex.x, currentIndex.y] + hCostGrid[currentIndex.x, currentIndex.y];
-            for (int i = 1; i < openSet.Count; i++)
-            {
-                int fCost = gCostGrid[openSet[i].x, openSet[i].y] + hCostGrid[openSet[i].x, openSet[i].y];
-                if (fCost < currentFCost)
-                {
-                    currentIndex = openSet[i];
-                    currentNodeIndex = i;
-                }
-            }
-            openSet.RemoveAt(currentNodeIndex);
-            closedSet.Add(currentIndex);
-            if (currentIndex == endIndex)
-            {
-                return RetracePath(startIndex, endIndex, parentGrid);
-            }
-            foreach (Vector2Int neighbor in GetNeighbors(currentIndex, grid))
-            {
-                if (!Nodes[neighbor.x, neighbor.y].IsAccessible || closedSet.Contains(neighbor))
-                {
-                    continue;
-                }
-                // Update gCost for the neighbor
-                int tentativeGCost = gCostGrid[currentIndex.x, currentIndex.y] + 1; // Assuming uniform cost for moving to a neighbor
-                if (tentativeGCost < gCostGrid[neighbor.x, neighbor.y] || !openSet.Contains(neighbor))
-                {
-                    gCostGrid[neighbor.x, neighbor.y] = tentativeGCost;
-                    parentGrid[neighbor.x, neighbor.y] = currentIndex;
-                }
-                if (!openSet.Contains(neighbor))
-                {
-                    openSet.Add(neighbor);
-                }
-            }
-        }
-        return null;
-    }
-
-    private List<Vector2Int> RetracePath(Vector2Int startIndex, Vector2Int endIndex, Vector2Int[,] parentGrid)
-    {
-        List<Vector2Int> path = new();
-        Vector2Int currentIndex = endIndex;
-        while (currentIndex != startIndex)
-        {
-            path.Add(currentIndex);
-            currentIndex = parentGrid[currentIndex.x, currentIndex.y];
-        }
-        path.Reverse();
-        return path;
-    }
-
-    private List<Vector2Int> GetNeighbors(Vector2Int index, NavigationGridNode[,] grid)
-    {
-        List<Vector2Int> neighbors = new();
-        int columns = grid.GetLength(0);
-        int rows = grid.GetLength(1);
-        // Check the four cardinal directions (up, down, left, right)
-        Vector2Int[] directions = new Vector2Int[]
-        {
-            new Vector2Int(0, 1),   // Up
-            new Vector2Int(0, -1),  // Down
-            new Vector2Int(-1, 0),  // Left
-            new Vector2Int(1, 0)    // Right
-        };
-        foreach (Vector2Int direction in directions)
-        {
-            Vector2Int neighborIndex = index + direction;
-            if (neighborIndex.x >= 0 && neighborIndex.x < columns && neighborIndex.y >= 0 && neighborIndex.y < rows)
-            {
-                neighbors.Add(neighborIndex);
-            }
-        }
-        return neighbors;
-    }
-
-    private int GetHCost(Vector2Int startIndex, Vector2Int endIndex)
-    {
-        return Mathf.Abs(startIndex.x - endIndex.x) + Mathf.Abs(startIndex.y - endIndex.y);
     }
 
     private void OnDrawGizmos()
@@ -190,9 +81,32 @@ public class NavigationGridManager : MonoBehaviour
         Gizmos.DrawLine(right, topRight);
         Gizmos.DrawLine(topRight, top);
         Gizmos.DrawLine(top, origin);
+
+        if (IsAccessible == null)
+        {
+            RebuildGridArray();
+        }
+        if (IsAccessible == null)
+        {
+            return;
+        }
+
+        for (int y = 0; y < IsAccessible.GetLength(1); y++)
+        {
+            for (int x = 0; x < IsAccessible.GetLength(0); x++)
+            {
+                Gizmos.color = IsAccessible[x, y] ? Color.yellow : Color.red;
+                Gizmos.DrawSphere(GetNodePosition(new Vector2Int(x, y)), _gizmoRadius);
+            }
+        }
     }
 
     private void Awake()
+    {
+        RebuildGridArray();
+    }
+
+    private void OnValidate()
     {
         RebuildGridArray();
     }
@@ -220,46 +134,21 @@ public class NavigationGridManager : MonoBehaviour
 
         Physics2D.SyncTransforms();
         Undo.RecordObject(this, "Generate Navigation Grid");
-        if (_generatedNodes == null)
-        {
-            _generatedNodes = new List<NavigationGridNode>();
-        }
-
-        foreach (NavigationGridNode node in _generatedNodes)
-        {
-            if (node != null)
-            {
-                Undo.DestroyObjectImmediate(node.gameObject);
-            }
-        }
-
-        _generatedNodes.Clear();
 
         int columns = GetNodeCount(_areaSize.x);
         int rows = GetNodeCount(_areaSize.y);
-        Nodes = new NavigationGridNode[columns, rows];
+        IsAccessible = new bool[columns, rows];
+        _serializedAccessibility = new bool[columns * rows];
 
         for (int y = 0; y < rows; y++)
         {
             for (int x = 0; x < columns; x++)
             {
-                GameObject instance = new("Grid Node");
-                NavigationGridNode node = instance.AddComponent<NavigationGridNode>();
-
-                Undo.RegisterCreatedObjectUndo(node.gameObject, "Generate Navigation Grid");
-                Undo.SetTransformParent(node.transform, transform, "Parent Navigation Grid Node");
-                node.name = "Grid Node (" + x + ", " + y + ")";
-                node.transform.position = transform.position
-                    + transform.right * (x * _nodeSpacing)
-                    + transform.up * (y * _nodeSpacing);
-
-                Vector2 nodePosition = node.transform.position;
+                Vector2 nodePosition = GetNodePosition(new Vector2Int(x, y));
                 bool overlapsGround = Physics2D.OverlapPoint(nodePosition, _groundLayer) != null
                     || Physics2D.OverlapCircle(nodePosition, _collisionCheckRadius, _groundLayer) != null;
-                node.SetAccessible(!overlapsGround);
-
-                Nodes[x, y] = node;
-                _generatedNodes.Add(node);
+                IsAccessible[x, y] = !overlapsGround;
+                _serializedAccessibility[y * columns + x] = IsAccessible[x, y];
             }
         }
 
@@ -269,28 +158,35 @@ public class NavigationGridManager : MonoBehaviour
 
     private void RebuildGridArray()
     {
-        if (!HasValidSettings() || _generatedNodes == null)
+        if (!HasValidSettings() || _serializedAccessibility == null)
         {
-            Nodes = null;
+            IsAccessible = null;
             return;
         }
 
         int columns = GetNodeCount(_areaSize.x);
         int rows = GetNodeCount(_areaSize.y);
-        if (_generatedNodes.Count != columns * rows)
+        if (_serializedAccessibility.Length != columns * rows)
         {
-            Nodes = null;
+            IsAccessible = null;
             return;
         }
 
-        Nodes = new NavigationGridNode[columns, rows];
+        IsAccessible = new bool[columns, rows];
         for (int y = 0; y < rows; y++)
         {
             for (int x = 0; x < columns; x++)
             {
-                Nodes[x, y] = _generatedNodes[y * columns + x];
+                IsAccessible[x, y] = _serializedAccessibility[y * columns + x];
             }
         }
+    }
+
+    private Vector2 GetNodePosition(Vector2Int index)
+    {
+        return (Vector2)transform.position
+            + (Vector2)transform.right * (index.x * _nodeSpacing)
+            + (Vector2)transform.up * (index.y * _nodeSpacing);
     }
 
     private bool HasValidSettings()
