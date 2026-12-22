@@ -148,8 +148,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &9672704
 Transform:
   m_ObjectHideFlags: 0
@@ -194,8 +192,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &15214818
 Transform:
   m_ObjectHideFlags: 0
@@ -240,8 +236,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &19433597
 Transform:
   m_ObjectHideFlags: 0
@@ -286,8 +280,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &27799818
 Transform:
   m_ObjectHideFlags: 0
@@ -332,8 +324,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &27949602
 Transform:
   m_ObjectHideFlags: 0
@@ -378,8 +368,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &31485165
 Transform:
   m_ObjectHideFlags: 0
@@ -424,8 +412,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &34996950
 Transform:
   m_ObjectHideFlags: 0
@@ -470,8 +456,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &40689886
 Transform:
   m_ObjectHideFlags: 0
@@ -516,8 +500,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &41075460
 Transform:
   m_ObjectHideFlags: 0
@@ -562,8 +544,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &43146637
 Transform:
   m_ObjectHideFlags: 0
@@ -608,8 +588,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &51406223
 Transform:
   m_ObjectHideFlags: 0
@@ -654,8 +632,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &51898037
 Transform:
   m_ObjectHideFlags: 0
@@ -700,8 +676,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &52923382
 Transform:
   m_ObjectHideFlags: 0
@@ -746,8 +720,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &59991309
 Transform:
   m_ObjectHideFlags: 0
@@ -792,8 +764,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &61831195
 Transform:
   m_ObjectHideFlags: 0
@@ -838,8 +808,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &61937128
 Transform:
   m_ObjectHideFlags: 0
@@ -884,8 +852,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &69507637
 Transform:
   m_ObjectHideFlags: 0
@@ -1136,8 +1102,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &77626381
 Transform:
   m_ObjectHideFlags: 0
@@ -1182,8 +1146,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &86947711
 Transform:
   m_ObjectHideFlags: 0
@@ -1228,8 +1190,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &90334302
 Transform:
   m_ObjectHideFlags: 0
@@ -1274,8 +1234,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &96127239
 Transform:
   m_ObjectHideFlags: 0
@@ -1320,8 +1278,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &129985071
 Transform:
   m_ObjectHideFlags: 0
@@ -1366,8 +1322,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &132862475
 Transform:
   m_ObjectHideFlags: 0
@@ -1412,8 +1366,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &135774622
 Transform:
   m_ObjectHideFlags: 0
@@ -1458,8 +1410,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &137624573
 Transform:
   m_ObjectHideFlags: 0
@@ -1504,8 +1454,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &143023804
 Transform:
   m_ObjectHideFlags: 0
@@ -1550,8 +1498,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &148399042
 Transform:
   m_ObjectHideFlags: 0
@@ -1596,8 +1542,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &162425989
 Transform:
   m_ObjectHideFlags: 0
@@ -1642,8 +1586,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &170429403
 Transform:
   m_ObjectHideFlags: 0
@@ -1688,8 +1630,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &172286924
 Transform:
   m_ObjectHideFlags: 0
@@ -1734,8 +1674,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &196934554
 Transform:
   m_ObjectHideFlags: 0
@@ -1780,8 +1718,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &212627111
 Transform:
   m_ObjectHideFlags: 0
@@ -1826,8 +1762,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &222195153
 Transform:
   m_ObjectHideFlags: 0
@@ -1872,8 +1806,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &229686733
 Transform:
   m_ObjectHideFlags: 0
@@ -1918,8 +1850,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &251763269
 Transform:
   m_ObjectHideFlags: 0
@@ -1964,8 +1894,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &260622089
 Transform:
   m_ObjectHideFlags: 0
@@ -2010,8 +1938,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &281368952
 Transform:
   m_ObjectHideFlags: 0
@@ -2056,8 +1982,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &283649349
 Transform:
   m_ObjectHideFlags: 0
@@ -2102,8 +2026,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &301267898
 Transform:
   m_ObjectHideFlags: 0
@@ -2148,8 +2070,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &301504573
 Transform:
   m_ObjectHideFlags: 0
@@ -2194,8 +2114,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &304950479
 Transform:
   m_ObjectHideFlags: 0
@@ -2240,8 +2158,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &317195541
 Transform:
   m_ObjectHideFlags: 0
@@ -2286,8 +2202,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &330770058
 Transform:
   m_ObjectHideFlags: 0
@@ -2369,8 +2283,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &331160598
 Transform:
   m_ObjectHideFlags: 0
@@ -2386,6 +2298,74 @@ Transform:
   m_Children: []
   m_Father: {fileID: 848869438}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &339645383
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 339645384}
+  - component: {fileID: 339645385}
+  m_Layer: 7
+  m_Name: Cliff Check
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &339645384
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 339645383}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.2, y: 0.39, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 459316249}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!58 &339645385
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 339645383}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.05
 --- !u!1 &342078216
 GameObject:
   m_ObjectHideFlags: 0
@@ -2415,8 +2395,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &342078218
 Transform:
   m_ObjectHideFlags: 0
@@ -2461,8 +2439,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &349076732
 Transform:
   m_ObjectHideFlags: 0
@@ -2507,8 +2483,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &353762426
 Transform:
   m_ObjectHideFlags: 0
@@ -2553,8 +2527,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &358869510
 Transform:
   m_ObjectHideFlags: 0
@@ -2599,8 +2571,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &370302188
 Transform:
   m_ObjectHideFlags: 0
@@ -2645,8 +2615,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &379279873
 Transform:
   m_ObjectHideFlags: 0
@@ -2691,8 +2659,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &389276158
 Transform:
   m_ObjectHideFlags: 0
@@ -2737,8 +2703,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &395630741
 Transform:
   m_ObjectHideFlags: 0
@@ -2783,8 +2747,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &397559414
 Transform:
   m_ObjectHideFlags: 0
@@ -2829,8 +2791,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &398044761
 Transform:
   m_ObjectHideFlags: 0
@@ -2875,8 +2835,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &402932789
 Transform:
   m_ObjectHideFlags: 0
@@ -3005,8 +2963,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &428153886
 Transform:
   m_ObjectHideFlags: 0
@@ -3051,8 +3007,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &428418211
 Transform:
   m_ObjectHideFlags: 0
@@ -3097,8 +3051,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &439896562
 Transform:
   m_ObjectHideFlags: 0
@@ -3143,8 +3095,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &450238793
 Transform:
   m_ObjectHideFlags: 0
@@ -3189,8 +3139,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &458032442
 Transform:
   m_ObjectHideFlags: 0
@@ -3206,6 +3154,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 848869438}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &459316249 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3355809946270819509, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+  m_PrefabInstance: {fileID: 8860095821792531112}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &467325586
 GameObject:
   m_ObjectHideFlags: 0
@@ -3235,8 +3188,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &467325588
 Transform:
   m_ObjectHideFlags: 0
@@ -3281,8 +3232,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &474875204
 Transform:
   m_ObjectHideFlags: 0
@@ -3327,8 +3276,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &489544503
 Transform:
   m_ObjectHideFlags: 0
@@ -3373,8 +3320,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &506818973
 Transform:
   m_ObjectHideFlags: 0
@@ -3419,8 +3364,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &510949913
 Transform:
   m_ObjectHideFlags: 0
@@ -3649,8 +3592,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &533051285
 Transform:
   m_ObjectHideFlags: 0
@@ -3695,8 +3636,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &544393892
 Transform:
   m_ObjectHideFlags: 0
@@ -3741,8 +3680,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &557814727
 Transform:
   m_ObjectHideFlags: 0
@@ -3787,8 +3724,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &563515797
 Transform:
   m_ObjectHideFlags: 0
@@ -3833,8 +3768,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &565389832
 Transform:
   m_ObjectHideFlags: 0
@@ -3879,8 +3812,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &574997563
 Transform:
   m_ObjectHideFlags: 0
@@ -3925,8 +3856,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &577082578
 Transform:
   m_ObjectHideFlags: 0
@@ -3971,8 +3900,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &590078760
 Transform:
   m_ObjectHideFlags: 0
@@ -4017,8 +3944,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &593330473
 Transform:
   m_ObjectHideFlags: 0
@@ -4125,8 +4050,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &602807473
 Transform:
   m_ObjectHideFlags: 0
@@ -4171,8 +4094,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &612444576
 Transform:
   m_ObjectHideFlags: 0
@@ -4322,8 +4243,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &650809745
 Transform:
   m_ObjectHideFlags: 0
@@ -4368,8 +4287,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &679123424
 Transform:
   m_ObjectHideFlags: 0
@@ -4414,8 +4331,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &679225793
 Transform:
   m_ObjectHideFlags: 0
@@ -4460,8 +4375,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &687808630
 Transform:
   m_ObjectHideFlags: 0
@@ -4506,8 +4419,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &692837510
 Transform:
   m_ObjectHideFlags: 0
@@ -4552,8 +4463,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &694521862
 Transform:
   m_ObjectHideFlags: 0
@@ -4598,8 +4507,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &694762702
 Transform:
   m_ObjectHideFlags: 0
@@ -4644,8 +4551,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &709138348
 Transform:
   m_ObjectHideFlags: 0
@@ -4690,8 +4595,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &709818435
 Transform:
   m_ObjectHideFlags: 0
@@ -4736,8 +4639,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &715413753
 Transform:
   m_ObjectHideFlags: 0
@@ -4782,8 +4683,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &720562921
 Transform:
   m_ObjectHideFlags: 0
@@ -4828,8 +4727,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &731066651
 Transform:
   m_ObjectHideFlags: 0
@@ -4874,8 +4771,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &738431196
 Transform:
   m_ObjectHideFlags: 0
@@ -4982,8 +4877,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &744013976
 Transform:
   m_ObjectHideFlags: 0
@@ -5028,8 +4921,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &747639204
 Transform:
   m_ObjectHideFlags: 0
@@ -5074,8 +4965,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &763802399
 Transform:
   m_ObjectHideFlags: 0
@@ -5120,8 +5009,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &765870606
 Transform:
   m_ObjectHideFlags: 0
@@ -5166,8 +5053,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &767037878
 Transform:
   m_ObjectHideFlags: 0
@@ -5212,8 +5097,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &770719119
 Transform:
   m_ObjectHideFlags: 0
@@ -5258,8 +5141,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &775175759
 Transform:
   m_ObjectHideFlags: 0
@@ -5304,8 +5185,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &788090572
 Transform:
   m_ObjectHideFlags: 0
@@ -5350,8 +5229,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &797398885
 Transform:
   m_ObjectHideFlags: 0
@@ -5396,8 +5273,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &806994992
 Transform:
   m_ObjectHideFlags: 0
@@ -5442,8 +5317,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &816691321
 Transform:
   m_ObjectHideFlags: 0
@@ -5488,8 +5361,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &822724695
 Transform:
   m_ObjectHideFlags: 0
@@ -5534,8 +5405,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &825157413
 Transform:
   m_ObjectHideFlags: 0
@@ -5580,8 +5449,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &835677501
 Transform:
   m_ObjectHideFlags: 0
@@ -5626,8 +5493,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &836412858
 Transform:
   m_ObjectHideFlags: 0
@@ -6012,8 +5877,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &859184171
 Transform:
   m_ObjectHideFlags: 0
@@ -6058,8 +5921,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &866492535
 Transform:
   m_ObjectHideFlags: 0
@@ -6104,8 +5965,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &866564162
 Transform:
   m_ObjectHideFlags: 0
@@ -6150,8 +6009,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &866855533
 Transform:
   m_ObjectHideFlags: 0
@@ -6196,8 +6053,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &868003560
 Transform:
   m_ObjectHideFlags: 0
@@ -6242,8 +6097,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &874305275
 Transform:
   m_ObjectHideFlags: 0
@@ -6288,8 +6141,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &889556004
 Transform:
   m_ObjectHideFlags: 0
@@ -6334,8 +6185,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &903212987
 Transform:
   m_ObjectHideFlags: 0
@@ -6380,8 +6229,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &906340538
 Transform:
   m_ObjectHideFlags: 0
@@ -6426,8 +6273,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &907204801
 Transform:
   m_ObjectHideFlags: 0
@@ -6472,8 +6317,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &907611551
 Transform:
   m_ObjectHideFlags: 0
@@ -6518,8 +6361,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &907889764
 Transform:
   m_ObjectHideFlags: 0
@@ -6666,8 +6507,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &914509731
 Transform:
   m_ObjectHideFlags: 0
@@ -6712,8 +6551,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &917667295
 Transform:
   m_ObjectHideFlags: 0
@@ -6758,8 +6595,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &922443083
 Transform:
   m_ObjectHideFlags: 0
@@ -6804,8 +6639,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &933523333
 Transform:
   m_ObjectHideFlags: 0
@@ -6850,8 +6683,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &970063773
 Transform:
   m_ObjectHideFlags: 0
@@ -6896,8 +6727,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &971066833
 Transform:
   m_ObjectHideFlags: 0
@@ -6942,8 +6771,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &971282032
 Transform:
   m_ObjectHideFlags: 0
@@ -6988,8 +6815,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &973178155
 Transform:
   m_ObjectHideFlags: 0
@@ -7034,8 +6859,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &984293437
 Transform:
   m_ObjectHideFlags: 0
@@ -7080,8 +6903,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &987106500
 Transform:
   m_ObjectHideFlags: 0
@@ -7126,8 +6947,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &987776219
 Transform:
   m_ObjectHideFlags: 0
@@ -7172,8 +6991,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &991749630
 Transform:
   m_ObjectHideFlags: 0
@@ -7218,8 +7035,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1009286018
 Transform:
   m_ObjectHideFlags: 0
@@ -7264,8 +7079,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &1012586479
 Transform:
   m_ObjectHideFlags: 0
@@ -7310,8 +7123,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1014699972
 Transform:
   m_ObjectHideFlags: 0
@@ -7356,8 +7167,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1017342673
 Transform:
   m_ObjectHideFlags: 0
@@ -7402,8 +7211,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1026254349
 Transform:
   m_ObjectHideFlags: 0
@@ -7479,8 +7286,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1027993781
 Transform:
   m_ObjectHideFlags: 0
@@ -7587,8 +7392,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1045898503
 Transform:
   m_ObjectHideFlags: 0
@@ -7633,8 +7436,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1048836951
 Transform:
   m_ObjectHideFlags: 0
@@ -7679,8 +7480,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1051094517
 Transform:
   m_ObjectHideFlags: 0
@@ -7725,8 +7524,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1051723518
 Transform:
   m_ObjectHideFlags: 0
@@ -7771,8 +7568,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1052709265
 Transform:
   m_ObjectHideFlags: 0
@@ -7788,6 +7583,47 @@ Transform:
   m_Children: []
   m_Father: {fileID: 848869438}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1053829931 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7156762466852037034, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+  m_PrefabInstance: {fileID: 8860095821792531112}
+  m_PrefabAsset: {fileID: 0}
+--- !u!58 &1053829933
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1053829931}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.05
 --- !u!4 &1079768430 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6116224193943788737, guid: c826eab1a1283ec4fa2f1de5658cf094, type: 3}
@@ -7822,8 +7658,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1084907185
 Transform:
   m_ObjectHideFlags: 0
@@ -7868,8 +7702,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1089593139
 Transform:
   m_ObjectHideFlags: 0
@@ -7914,8 +7746,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1102307456
 Transform:
   m_ObjectHideFlags: 0
@@ -7960,8 +7790,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1106405243
 Transform:
   m_ObjectHideFlags: 0
@@ -8006,8 +7834,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1107438654
 Transform:
   m_ObjectHideFlags: 0
@@ -8052,8 +7878,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1113102706
 Transform:
   m_ObjectHideFlags: 0
@@ -8098,8 +7922,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1127296117
 Transform:
   m_ObjectHideFlags: 0
@@ -8144,8 +7966,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1133646431
 Transform:
   m_ObjectHideFlags: 0
@@ -8190,8 +8010,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1135020965
 Transform:
   m_ObjectHideFlags: 0
@@ -8236,8 +8054,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1156428862
 Transform:
   m_ObjectHideFlags: 0
@@ -8282,8 +8098,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1160451504
 Transform:
   m_ObjectHideFlags: 0
@@ -8328,8 +8142,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1164232058
 Transform:
   m_ObjectHideFlags: 0
@@ -8374,8 +8186,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1168423095
 Transform:
   m_ObjectHideFlags: 0
@@ -8420,8 +8230,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1170066914
 Transform:
   m_ObjectHideFlags: 0
@@ -8466,8 +8274,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1171147716
 Transform:
   m_ObjectHideFlags: 0
@@ -8512,8 +8318,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1177250922
 Transform:
   m_ObjectHideFlags: 0
@@ -8558,8 +8362,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1179080293
 Transform:
   m_ObjectHideFlags: 0
@@ -8604,8 +8406,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1189832516
 Transform:
   m_ObjectHideFlags: 0
@@ -8650,8 +8450,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1192078219
 Transform:
   m_ObjectHideFlags: 0
@@ -8696,8 +8494,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1195553378
 Transform:
   m_ObjectHideFlags: 0
@@ -8742,8 +8538,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1196332809
 Transform:
   m_ObjectHideFlags: 0
@@ -8788,8 +8582,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1207608032
 Transform:
   m_ObjectHideFlags: 0
@@ -8834,8 +8626,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1213342097
 Transform:
   m_ObjectHideFlags: 0
@@ -8880,8 +8670,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1221685724
 Transform:
   m_ObjectHideFlags: 0
@@ -8926,8 +8714,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1225752414
 Transform:
   m_ObjectHideFlags: 0
@@ -8972,8 +8758,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1226440015
 Transform:
   m_ObjectHideFlags: 0
@@ -9018,8 +8802,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1226748064
 Transform:
   m_ObjectHideFlags: 0
@@ -9064,8 +8846,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1239606456
 Transform:
   m_ObjectHideFlags: 0
@@ -9110,8 +8890,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1242362868
 Transform:
   m_ObjectHideFlags: 0
@@ -9156,8 +8934,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1246994164
 Transform:
   m_ObjectHideFlags: 0
@@ -9202,8 +8978,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1252626445
 Transform:
   m_ObjectHideFlags: 0
@@ -9248,8 +9022,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1253238463
 Transform:
   m_ObjectHideFlags: 0
@@ -9294,8 +9066,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1255142109
 Transform:
   m_ObjectHideFlags: 0
@@ -9311,6 +9081,47 @@ Transform:
   m_Children: []
   m_Father: {fileID: 848869438}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1257140679 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4596420331099736186, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+  m_PrefabInstance: {fileID: 8860095821792531112}
+  m_PrefabAsset: {fileID: 0}
+--- !u!58 &1257140681
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257140679}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.05
 --- !u!1 &1261463514
 GameObject:
   m_ObjectHideFlags: 0
@@ -9340,8 +9151,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1261463516
 Transform:
   m_ObjectHideFlags: 0
@@ -9386,8 +9195,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1264928713
 Transform:
   m_ObjectHideFlags: 0
@@ -9432,8 +9239,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1266649216
 Transform:
   m_ObjectHideFlags: 0
@@ -9478,8 +9283,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1268901016
 Transform:
   m_ObjectHideFlags: 0
@@ -9524,8 +9327,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1271111827
 Transform:
   m_ObjectHideFlags: 0
@@ -9570,8 +9371,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1288390056
 Transform:
   m_ObjectHideFlags: 0
@@ -9616,8 +9415,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1292929854
 Transform:
   m_ObjectHideFlags: 0
@@ -9662,8 +9459,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &1298124269
 Transform:
   m_ObjectHideFlags: 0
@@ -9708,8 +9503,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1298738900
 Transform:
   m_ObjectHideFlags: 0
@@ -9754,8 +9547,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1307188140
 Transform:
   m_ObjectHideFlags: 0
@@ -9800,8 +9591,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1309075780
 Transform:
   m_ObjectHideFlags: 0
@@ -12336,8 +12125,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1328004322
 Transform:
   m_ObjectHideFlags: 0
@@ -12382,8 +12169,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1329694678
 Transform:
   m_ObjectHideFlags: 0
@@ -12428,8 +12213,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1330550476
 Transform:
   m_ObjectHideFlags: 0
@@ -12474,8 +12257,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1333936607
 Transform:
   m_ObjectHideFlags: 0
@@ -12520,8 +12301,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1346994575
 Transform:
   m_ObjectHideFlags: 0
@@ -12566,8 +12345,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1353031971
 Transform:
   m_ObjectHideFlags: 0
@@ -12612,8 +12389,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1354655357
 Transform:
   m_ObjectHideFlags: 0
@@ -12658,8 +12433,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1357484534
 Transform:
   m_ObjectHideFlags: 0
@@ -12704,8 +12477,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1362363085
 Transform:
   m_ObjectHideFlags: 0
@@ -12750,8 +12521,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1367368370
 Transform:
   m_ObjectHideFlags: 0
@@ -12796,8 +12565,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1372413986
 Transform:
   m_ObjectHideFlags: 0
@@ -12842,8 +12609,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1385765213
 Transform:
   m_ObjectHideFlags: 0
@@ -12888,8 +12653,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1395202505
 Transform:
   m_ObjectHideFlags: 0
@@ -12934,8 +12697,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1405984688
 Transform:
   m_ObjectHideFlags: 0
@@ -12980,8 +12741,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1427912503
 Transform:
   m_ObjectHideFlags: 0
@@ -12997,6 +12756,47 @@ Transform:
   m_Children: []
   m_Father: {fileID: 848869438}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1433474955 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5516803064172038235, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+  m_PrefabInstance: {fileID: 8860095821792531112}
+  m_PrefabAsset: {fileID: 0}
+--- !u!58 &1433474957
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1433474955}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.05
 --- !u!1 &1434126228
 GameObject:
   m_ObjectHideFlags: 0
@@ -13026,8 +12826,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1434126230
 Transform:
   m_ObjectHideFlags: 0
@@ -13072,8 +12870,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1443921121
 Transform:
   m_ObjectHideFlags: 0
@@ -13118,8 +12914,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1444690694
 Transform:
   m_ObjectHideFlags: 0
@@ -13164,8 +12958,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1445999521
 Transform:
   m_ObjectHideFlags: 0
@@ -13210,8 +13002,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1459817736
 Transform:
   m_ObjectHideFlags: 0
@@ -13256,8 +13046,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1467095174
 Transform:
   m_ObjectHideFlags: 0
@@ -13302,8 +13090,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1475845367
 Transform:
   m_ObjectHideFlags: 0
@@ -13348,8 +13134,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1502193449
 Transform:
   m_ObjectHideFlags: 0
@@ -13394,8 +13178,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1551496433
 Transform:
   m_ObjectHideFlags: 0
@@ -13440,8 +13222,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1565073461
 Transform:
   m_ObjectHideFlags: 0
@@ -13486,8 +13266,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1567237843
 Transform:
   m_ObjectHideFlags: 0
@@ -13532,8 +13310,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1568737763
 Transform:
   m_ObjectHideFlags: 0
@@ -13578,8 +13354,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1569376172
 Transform:
   m_ObjectHideFlags: 0
@@ -13686,8 +13460,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1577746219
 Transform:
   m_ObjectHideFlags: 0
@@ -13732,8 +13504,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1580363751
 Transform:
   m_ObjectHideFlags: 0
@@ -13778,8 +13548,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1583489903
 Transform:
   m_ObjectHideFlags: 0
@@ -13824,8 +13592,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1586299489
 Transform:
   m_ObjectHideFlags: 0
@@ -13870,8 +13636,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1587979801
 Transform:
   m_ObjectHideFlags: 0
@@ -13916,8 +13680,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1595159721
 Transform:
   m_ObjectHideFlags: 0
@@ -13962,8 +13724,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1619408441
 Transform:
   m_ObjectHideFlags: 0
@@ -14070,8 +13830,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1654201401
 Transform:
   m_ObjectHideFlags: 0
@@ -14116,8 +13874,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &1669545751
 Transform:
   m_ObjectHideFlags: 0
@@ -14162,8 +13918,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1674193036
 Transform:
   m_ObjectHideFlags: 0
@@ -14208,8 +13962,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1674750300
 Transform:
   m_ObjectHideFlags: 0
@@ -14254,8 +14006,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1676824673
 Transform:
   m_ObjectHideFlags: 0
@@ -14300,8 +14050,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1682347597
 Transform:
   m_ObjectHideFlags: 0
@@ -14346,8 +14094,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1693272164
 Transform:
   m_ObjectHideFlags: 0
@@ -14392,8 +14138,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1700650130
 Transform:
   m_ObjectHideFlags: 0
@@ -14438,8 +14182,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &1707781071
 Transform:
   m_ObjectHideFlags: 0
@@ -14484,8 +14226,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1715646606
 Transform:
   m_ObjectHideFlags: 0
@@ -14530,8 +14270,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1716308698
 Transform:
   m_ObjectHideFlags: 0
@@ -14576,8 +14314,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1717930965
 Transform:
   m_ObjectHideFlags: 0
@@ -14622,8 +14358,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1729617232
 Transform:
   m_ObjectHideFlags: 0
@@ -14668,8 +14402,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1735288822
 Transform:
   m_ObjectHideFlags: 0
@@ -14714,8 +14446,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1738396535
 Transform:
   m_ObjectHideFlags: 0
@@ -14760,8 +14490,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1749695536
 Transform:
   m_ObjectHideFlags: 0
@@ -14806,8 +14534,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1750012446
 Transform:
   m_ObjectHideFlags: 0
@@ -14852,8 +14578,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1760641595
 Transform:
   m_ObjectHideFlags: 0
@@ -14898,8 +14622,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1762106892
 Transform:
   m_ObjectHideFlags: 0
@@ -14944,8 +14666,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1767953680
 Transform:
   m_ObjectHideFlags: 0
@@ -14990,8 +14710,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1772076719
 Transform:
   m_ObjectHideFlags: 0
@@ -15036,8 +14754,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &1776827472
 Transform:
   m_ObjectHideFlags: 0
@@ -15082,8 +14798,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1778171544
 Transform:
   m_ObjectHideFlags: 0
@@ -15128,8 +14842,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1780768809
 Transform:
   m_ObjectHideFlags: 0
@@ -15174,8 +14886,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1780794269
 Transform:
   m_ObjectHideFlags: 0
@@ -15220,8 +14930,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1784288314
 Transform:
   m_ObjectHideFlags: 0
@@ -15266,8 +14974,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1786763255
 Transform:
   m_ObjectHideFlags: 0
@@ -15312,8 +15018,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1797025870
 Transform:
   m_ObjectHideFlags: 0
@@ -15358,8 +15062,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1802819738
 Transform:
   m_ObjectHideFlags: 0
@@ -15404,8 +15106,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1806196334
 Transform:
   m_ObjectHideFlags: 0
@@ -15450,8 +15150,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1806719275
 Transform:
   m_ObjectHideFlags: 0
@@ -15496,8 +15194,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1813327011
 Transform:
   m_ObjectHideFlags: 0
@@ -15542,8 +15238,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1830837757
 Transform:
   m_ObjectHideFlags: 0
@@ -15588,8 +15282,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1832706541
 Transform:
   m_ObjectHideFlags: 0
@@ -15634,8 +15326,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1836267232
 Transform:
   m_ObjectHideFlags: 0
@@ -15680,8 +15370,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1843599694
 Transform:
   m_ObjectHideFlags: 0
@@ -15726,8 +15414,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1852078935
 Transform:
   m_ObjectHideFlags: 0
@@ -15772,8 +15458,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1852483090
 Transform:
   m_ObjectHideFlags: 0
@@ -15818,8 +15502,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1873298349
 Transform:
   m_ObjectHideFlags: 0
@@ -15864,8 +15546,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1875356478
 Transform:
   m_ObjectHideFlags: 0
@@ -15910,8 +15590,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1878189358
 Transform:
   m_ObjectHideFlags: 0
@@ -15956,8 +15634,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &1884066248
 Transform:
   m_ObjectHideFlags: 0
@@ -16002,8 +15678,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1909820349
 Transform:
   m_ObjectHideFlags: 0
@@ -16048,8 +15722,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1918419478
 Transform:
   m_ObjectHideFlags: 0
@@ -16094,8 +15766,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1933802670
 Transform:
   m_ObjectHideFlags: 0
@@ -16140,8 +15810,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1935098818
 Transform:
   m_ObjectHideFlags: 0
@@ -16186,8 +15854,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1938675110
 Transform:
   m_ObjectHideFlags: 0
@@ -16232,8 +15898,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1940420045
 Transform:
   m_ObjectHideFlags: 0
@@ -16278,8 +15942,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1940664047
 Transform:
   m_ObjectHideFlags: 0
@@ -16324,8 +15986,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1941954459
 Transform:
   m_ObjectHideFlags: 0
@@ -16370,8 +16030,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &1978100573
 Transform:
   m_ObjectHideFlags: 0
@@ -16416,8 +16074,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2002530444
 Transform:
   m_ObjectHideFlags: 0
@@ -16462,8 +16118,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2004882060
 Transform:
   m_ObjectHideFlags: 0
@@ -16553,8 +16207,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2041635648
 Transform:
   m_ObjectHideFlags: 0
@@ -16599,8 +16251,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2049108609
 Transform:
   m_ObjectHideFlags: 0
@@ -16645,8 +16295,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 0
 --- !u!4 &2054674100
 Transform:
   m_ObjectHideFlags: 0
@@ -16691,8 +16339,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2056969689
 Transform:
   m_ObjectHideFlags: 0
@@ -16737,8 +16383,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2079909558
 Transform:
   m_ObjectHideFlags: 0
@@ -16783,8 +16427,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2080273622
 Transform:
   m_ObjectHideFlags: 0
@@ -16829,8 +16471,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2081384999
 Transform:
   m_ObjectHideFlags: 0
@@ -16875,8 +16515,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2081939473
 Transform:
   m_ObjectHideFlags: 0
@@ -16921,8 +16559,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2082977245
 Transform:
   m_ObjectHideFlags: 0
@@ -16967,8 +16603,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2084743824
 Transform:
   m_ObjectHideFlags: 0
@@ -17013,8 +16647,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2090201839
 Transform:
   m_ObjectHideFlags: 0
@@ -17059,8 +16691,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2106929816
 Transform:
   m_ObjectHideFlags: 0
@@ -17105,8 +16735,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2125859167
 Transform:
   m_ObjectHideFlags: 0
@@ -17151,8 +16779,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2132230102
 Transform:
   m_ObjectHideFlags: 0
@@ -17197,8 +16823,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2134790907
 Transform:
   m_ObjectHideFlags: 0
@@ -17243,8 +16867,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2137367522
 Transform:
   m_ObjectHideFlags: 0
@@ -17289,8 +16911,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b6164df258f7a7419f35391969d7509, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NavigationGridNode
-  _gizmoRadius: 0.1
-  _isAccessible: 1
 --- !u!4 &2145004744
 Transform:
   m_ObjectHideFlags: 0
@@ -17497,6 +17117,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1962537609173933374, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1962537609173933374, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1962537609173933374, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1962537609173933374, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3355809946270819509, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -17537,18 +17173,66 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3362912424408075790, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3362912424408075790, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3362912424408075790, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3362912424408075790, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4248552465144428222, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: _cliffCheckPoint
+      value: 
+      objectReference: {fileID: 339645384}
     - target: {fileID: 5774365358889088685, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
       propertyPath: _canvas
       value: 
       objectReference: {fileID: 912278033}
+    - target: {fileID: 6302314646887498265, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6302314646887498265, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6302314646887498265, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6302314646887498265, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.14
+      objectReference: {fileID: 0}
     - target: {fileID: 6429356486356830806, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3355809946270819509, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 339645384}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4596420331099736186, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1257140681}
+    - targetCorrespondingSourceObject: {fileID: 5516803064172038235, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1433474957}
+    - targetCorrespondingSourceObject: {fileID: 7156762466852037034, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1053829933}
   m_SourcePrefab: {fileID: 100100000, guid: 7e91eab1632c06748af9e97252d33922, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

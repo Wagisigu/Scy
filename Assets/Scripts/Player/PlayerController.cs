@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(Animator))]
@@ -26,12 +27,15 @@ public class PlayerController : MonoBehaviour
     #region Contact Checks
     [Header("Ground Check Setup")]
     [SerializeField] private Transform[] _groundCheckPoints;
+    private CircleCollider2D[] _groundCheckColliders;
     [SerializeField] private Transform _wallCheckPoint;
-    [SerializeField] private float _groundCheckRadius = 0.2f;
-    [SerializeField] private float _wallCheckRadius = 0.2f;
+    private CircleCollider2D _wallCheckCollider;
+    [SerializeField] private Transform _cliffCheckPoint;
+    private CircleCollider2D _cliffCheckCollider;
     [SerializeField] private LayerMask _groundLayer;
-    public bool IsGrounded;
-    public bool IsWalled;
+    public bool IsGrounded { get; private set; }
+    public bool IsWalled { get; private set; }
+    public bool IsCliffed { get; private set; }
     public int WallDirection { get; private set; } // 1 for right wall, -1 for left wall
     #endregion
 
@@ -44,6 +48,8 @@ public class PlayerController : MonoBehaviour
     public PlayerState AttackState { get; private set; }
     public PlayerState AirState { get; private set; }
     public PlayerState WallState { get; private set; }
+    public PlayerState HangingState { get; private set; }
+    public PlayerState ClimbingState { get; private set; }
     public PlayerState DodgeState { get; private set; }
     public PlayerState SprintState { get; private set; }
     #endregion
@@ -76,6 +82,26 @@ public class PlayerController : MonoBehaviour
         _attack = GetComponent<Attack>();
         _spriteRenderer = GetComponent<SpriteRenderer>();
         _spriteOgColor = _spriteRenderer.color;
+        _groundCheckColliders = new CircleCollider2D[_groundCheckPoints.Length];
+
+        for (int i = 0; i < _groundCheckPoints.Length; i++)
+        {
+            _groundCheckColliders[i] = _groundCheckPoints[i].GetComponent<CircleCollider2D>();
+            if (_groundCheckColliders[i] == null)
+            {
+                Debug.LogError($"CircleCollider2D is not assigned to ground check point at index {i}.");
+            }
+        }
+        _wallCheckCollider = _wallCheckPoint.GetComponent<CircleCollider2D>();
+        if (_wallCheckCollider == null)
+        {
+            Debug.LogError("CircleCollider2D is not assigned to wall check point.");
+        }
+        _cliffCheckCollider = _cliffCheckPoint.GetComponent<CircleCollider2D>();
+        if (_cliffCheckCollider == null)
+        {
+            Debug.LogError("CircleCollider2D is not assigned to cliff check point.");
+        }
 
         _health.OnDamaged.AddListener(() => BlinkPlayer(0.5f, 0.5f)); // Blink for 0.5 seconds with a 0.1-second interval when damaged
 
@@ -93,6 +119,8 @@ public class PlayerController : MonoBehaviour
         AttackState = new PlayerAttackState(this, _inputHandler, _playerData, StateMachine, "Attacking");
         AirState = new PlayerAirState(this, _inputHandler, _playerData, StateMachine, "Airborne");
         WallState = new PlayerWallState(this, _inputHandler, _playerData, StateMachine, "WallClinging");
+        HangingState = new PlayerHangingState(this, _inputHandler, _playerData, StateMachine, "Hanging");
+        ClimbingState = new PlayerClimbingState(this, _inputHandler, _playerData, StateMachine, "Climbing");
         DodgeState = new PlayerDodgeState(this, _inputHandler, _playerData, StateMachine, "Roll");
         SprintState = new PlayerSprintState(this, _inputHandler, _playerData, StateMachine, "KatanaSprint");
 
@@ -120,6 +148,14 @@ public class PlayerController : MonoBehaviour
         _animator.SetFloat("VerticalSpeed", _rb.linearVelocityY);
         _animator.SetFloat("HorizontalSpeed", _rb.linearVelocityX);
         IsGrounded = false;
+
+        List<Collider2D> groundColliders = new();
+        ContactFilter2D filter = new()
+        {
+            useLayerMask = true,
+            layerMask = _groundLayer
+        };
+
         for (int i = 0; i < _groundCheckPoints.Length; i++)
         {
             if (_groundCheckPoints[i] == null)
@@ -128,7 +164,7 @@ public class PlayerController : MonoBehaviour
             }
             else
             {
-                if (Physics2D.OverlapCircle(_groundCheckPoints[i].position, _groundCheckRadius, _groundLayer))
+                if (Physics2D.OverlapCollider(_groundCheckColliders[i], filter, groundColliders) != 0)
                 {
                     CanDoubleJump = true; // Reset double jump when grounded
                     IsGrounded = true;
@@ -136,11 +172,13 @@ public class PlayerController : MonoBehaviour
                 }
             }
         }
-        IsWalled = Physics2D.OverlapCircle(_wallCheckPoint.position, _wallCheckRadius, _groundLayer);
+
+        IsWalled = Physics2D.OverlapCollider(_wallCheckCollider, filter, groundColliders) != 0;
         if (IsWalled)
         {
             CanDoubleJump = true; // Reset double jump when walled
             WallDirection = _wallCheckPoint.position.x > transform.position.x ? 1 : -1;
+            IsCliffed = Physics2D.OverlapCollider(_cliffCheckCollider, filter, groundColliders) == 0;
         }
         else
         {
@@ -200,6 +238,13 @@ public class PlayerController : MonoBehaviour
         {
             _rb.linearVelocityY *= multiplier;
         }
+    }
+
+    public void AttachToCliff()
+    {
+        // Stop all movement and attach to cliff
+        _rb.linearVelocity = Vector2.zero;
+        //_rb.position = new Vector2(_rb.position.x, _cliffCheckPoint.position.y);
     }
     #endregion
 
@@ -321,18 +366,5 @@ public class PlayerController : MonoBehaviour
     // Show gizmos for ground and wall check points in the editor
     private void OnDrawGizmosSelected()
     {
-        if (_groundCheckPoints != null)
-        {
-            Gizmos.color = Color.green;
-            foreach (Transform checkPoint in _groundCheckPoints)
-            {
-                Gizmos.DrawWireSphere(checkPoint.position, _groundCheckRadius);
-            }
-        }
-        if (_wallCheckPoint != null)
-        {
-            Gizmos.color = Color.blue;
-            Gizmos.DrawWireSphere(_wallCheckPoint.position, _wallCheckRadius);
-        }
     }
 }

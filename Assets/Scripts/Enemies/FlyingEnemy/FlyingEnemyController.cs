@@ -131,7 +131,12 @@ public class FlyingEnemyController : MonoBehaviour
 
     public void NavigateToPlayer()
     {
-        if (_navigator != null && PlayerTarget != null && Time.time - _lastNavigationTime > _flyingEnemyData.NavigationInterval)
+        // Check if the player is within range of just going to them directly
+        if (PlayerTarget != null && Vector2.Distance(transform.position, PlayerTarget.transform.position) <= _flyingEnemyData.DirectChaseRange)
+        {
+            _rb.linearVelocity = (PlayerTarget.transform.position - transform.position).normalized * _flyingEnemyData.MoveSpeed;
+        }
+        else if (_navigator != null && PlayerTarget != null && Time.time - _lastNavigationTime > _flyingEnemyData.NavigationInterval)
         {
             _navigator.SetDestination(PlayerTarget.transform.position, _flyingEnemyData.MoveSpeed);
             _lastNavigationTime = Time.time;

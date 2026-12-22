@@ -42,7 +42,14 @@ public class PlayerAirState : PlayerState
         }
         else if (_playerController.IsWalled)
         {
-            _stateMachine.ChangeState(_playerController.WallState);
+            if (_playerController.IsCliffed)
+            {
+                _stateMachine.ChangeState(_playerController.HangingState);
+            }
+            else
+            {
+                _stateMachine.ChangeState(_playerController.WallState);
+            }
         }
         else if (_inputHandler.AttackInput)
         {
