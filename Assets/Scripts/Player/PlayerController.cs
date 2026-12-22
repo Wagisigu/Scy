@@ -1,11 +1,12 @@
 using System.Collections;
 using UnityEngine;
-
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(Animator))]
 [RequireComponent(typeof(Health))]
 [RequireComponent(typeof(PlayerInputHandler))]
 [RequireComponent(typeof(Attack))]
+
+[RequireComponent(typeof(SpriteRenderer))]
 public class PlayerController : MonoBehaviour
 {
     #region Singleton
@@ -18,6 +19,7 @@ public class PlayerController : MonoBehaviour
     private Animator _animator;
     private PlayerInputHandler _inputHandler;
     private Attack _attack;
+    private SpriteRenderer _spriteRenderer;
     [SerializeField] private PlayerData _playerData;
     #endregion
 
@@ -55,6 +57,8 @@ public class PlayerController : MonoBehaviour
     #endregion
 
     private Coroutine _movementLockCoroutine;
+    private Coroutine _blinkCoroutine;
+    private Color _spriteOgColor;
 
     #region Velocity Accessors
     public Vector2 CurrentVelocity => _rb.linearVelocity;
@@ -70,6 +74,10 @@ public class PlayerController : MonoBehaviour
         _health = GetComponent<Health>();
         _inputHandler = GetComponent<PlayerInputHandler>();
         _attack = GetComponent<Attack>();
+        _spriteRenderer = GetComponent<SpriteRenderer>();
+        _spriteOgColor = _spriteRenderer.color;
+
+        _health.OnDamaged.AddListener(() => BlinkPlayer(0.5f, 0.5f)); // Blink for 0.5 seconds with a 0.1-second interval when damaged
 
         if (_playerData == null)
         {
@@ -212,6 +220,11 @@ public class PlayerController : MonoBehaviour
     {
         _animator.Play(animationName);
     }
+
+    public void BlinkPlayer(float duration, float blinkInterval)
+    {
+        _blinkCoroutine = StartCoroutine(BlinkCoroutine(duration, blinkInterval));
+    }
     #endregion
 
     #region Movement Control
@@ -288,6 +301,21 @@ public class PlayerController : MonoBehaviour
     public void SetInvulnerability(bool isInvulnerable)
     {
         _health.ManualInvulnerability = isInvulnerable;
+    }
+
+    private IEnumerator BlinkCoroutine(float duration, float blinkInterval)
+    {
+        float elapsedTime = 0f;
+        while (elapsedTime < duration)
+        {
+            _spriteRenderer.color = new Color(255f, 255f, 255f, 0.5f); // Make the player invisible
+            yield return new WaitForSeconds(blinkInterval / 2f);
+            _spriteRenderer.color = _spriteOgColor; // Restore the original color
+            yield return new WaitForSeconds(blinkInterval / 2f);
+            elapsedTime += blinkInterval;
+        }
+
+        _blinkCoroutine = null; // Reset the coroutine reference when done
     }
 
     // Show gizmos for ground and wall check points in the editor
