@@ -204,6 +204,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 681a1e55227c6724f82be90ba6b46442, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlyingEnemyController
+  _flyingEnemyData: {fileID: 11400000, guid: d8f30a691994b0c43aaf7aabad88a004, type: 2}
   _patrolSpeed: 1
   _patrolRadius: 3
   _chaseSpeed: 2

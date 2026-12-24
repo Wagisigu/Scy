@@ -14,9 +14,11 @@ public class PlayerHangingState : PlayerState
     public override void OnEnter()
     {
         base.OnEnter();
-        _playerController.DisableGravity();
         _playerController.SetVelocity(Vector2.zero);
-        _playerController.AttachToCliff();
+        if (!_playerController.AttachToCliff())
+        {
+            _stateMachine.ChangeState(_playerController.AirState);
+        }
     }
 
     public override void OnExit()
@@ -27,5 +29,11 @@ public class PlayerHangingState : PlayerState
     public override void Update()
     {
         base.Update();
+
+        if (_inputHandler.AttackInput)
+        {
+            _inputHandler.UseAttackInput();
+            _stateMachine.ChangeState(_playerController.ClimbingState);
+        }
     }
 }

@@ -65,6 +65,9 @@ public class PlayerController : MonoBehaviour
     private Coroutine _movementLockCoroutine;
     private Coroutine _blinkCoroutine;
     private Color _spriteOgColor;
+    private Vector2 _cliffHangPosition;
+    private Vector2 _cliffTopPosition;
+    private bool _isCliffTopPositionApplied;
 
     #region Velocity Accessors
     public Vector2 CurrentVelocity => _rb.linearVelocity;
@@ -240,11 +243,44 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    public void AttachToCliff()
+    public bool AttachToCliff()
     {
-        // Stop all movement and attach to cliff
+        float climbOffset = 0.4f * WallDirection;
+        Vector2 rayOrigin = new(_rb.position.x + climbOffset, _cliffCheckPoint.position.y + _cliffCheckCollider.radius);
+        float rayDistance = _rb.GetComponent<Collider2D>().bounds.size.y + _cliffCheckCollider.radius + _wallCheckCollider.radius;
+        RaycastHit2D cliffHit = Physics2D.Raycast(rayOrigin, Vector2.down, rayDistance, _groundLayer);
+        if (cliffHit.collider == null)
+        {
+            Debug.LogError($"Could not find the cliff top to attach the player. Ray origin: {rayOrigin}", this);
+            return false;
+        }
+
+        _cliffHangPosition = new Vector2(_rb.position.x, cliffHit.point.y - 0.33f);
+        _cliffTopPosition = new Vector2(_rb.position.x + climbOffset, cliffHit.point.y + 0.53f);
+        _isCliffTopPositionApplied = false;
+
         _rb.linearVelocity = Vector2.zero;
-        //_rb.position = new Vector2(_rb.position.x, _cliffCheckPoint.position.y);
+        _rb.bodyType = RigidbodyType2D.Kinematic;
+        _rb.position = _cliffHangPosition;
+        Physics2D.SyncTransforms();
+        return true;
+    }
+
+    public void SnapToCliffTop()
+    {
+        if (_isCliffTopPositionApplied) return;
+
+        _rb.position = _cliffTopPosition;
+        Physics2D.SyncTransforms();
+        _isCliffTopPositionApplied = true;
+    }
+
+    public void DetachFromCliff()
+    {
+        SnapToCliffTop();
+        _rb.linearVelocity = Vector2.zero;
+        _rb.bodyType = RigidbodyType2D.Dynamic;
+        Physics2D.SyncTransforms();
     }
     #endregion
 
